@@ -64,6 +64,22 @@ To install without preparing a task or calling the API, use `python3.10 main.py 
 
 Each pair shows the printed parts **separately** (left) and **fitted together** (right). [View the physical examples](https://huanngzhe.github.io/AmodalMate/#prints).
 
+## BibTeX
+
+If you find AmodalMate useful for your research, please cite our [arXiv paper](https://arxiv.org/abs/2612.10420). You can also [download the BibTeX entry](./amodalmate.bib).
+
+```bibtex
+@misc{fan2026amodalmate,
+  title         = {{AmodalMate}: Amodal {3D} Completion for Assembly via Mating-Guided Interface Repair},
+  author        = {Fan, Hongxing and Huang, Zhe and Wang, Xiaofan and Hu, Chaoyan and Sheng, Lu},
+  year          = {2026},
+  eprint        = {2612.10420},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.10420}
+}
+```
+
 ## Acknowledgments
 
 Our image-completion stage builds on [Multi-Agent-Amodal](https://github.com/fanhongxing/Multi-Agent-Amodal/tree/0fbcdccecad365725cd39f0f0ecdbd6c07ebbdf7) (Fan et al., ACM Multimedia 2025). See [third-party notices](THIRD_PARTY_NOTICES.md) for the adapted files and upstream license.
