@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://huanngzhe.github.io/AmodalMate/"><img src="docs/figures/project.png" height="27" alt="Project page"></a>
   <a href="https://arxiv.org/abs/2612.10420"><img src="docs/figures/paper.png" height="27" alt="Paper on arXiv: 2612.10420"></a>
-  <a href="https://huanngzhe.github.io/AmodalMate/#film-section"><img src="docs/figures/film.png" height="27" alt="Watch the 63-second assembly film"></a>
+  <a href="#assembly-film"><img src="docs/figures/film.png" height="27" alt="Watch the 63-second assembly film"></a>
 </p>
 
 [![AmodalMate recovers the missing geometry of a three-arm hub, aligns it with its mating shaft, and assembles the pair. The gallery below shows other assemblies.](docs/figures/teaser.webp)](https://huanngzhe.github.io/AmodalMate/#results)
@@ -14,12 +14,15 @@ AmodalMate uses a **known mating part** to recover geometry hidden in a single i
 
 [Explore 20 assemblies in 3D](https://huanngzhe.github.io/AmodalMate/#results) · [Jump to installation](#installation)
 
-<details>
-<summary><strong>Method diagram: from image completion to verified assembly</strong></summary>
+## Method
 
-![Stage 1 generates a candidate mesh. Stage 2 locates the mating interface, repairs it, estimates the pose and verifies the assembly.](docs/figures/method.webp)
+[![Method overview. Stage 1 completes the image and reconstructs a candidate mesh. Stage 2 locates the mating interface, repairs it, estimates the pose and checks the assembled pair.](docs/figures/method.webp)](docs/figures/method.webp)
 
-</details>
+## Assembly film
+
+[![Six assemblies in motion. Each sequence starts with the incomplete input, highlights the recovered surface and ends with the two parts fitting together.](docs/figures/assembly-film.webp)](https://huanngzhe.github.io/AmodalMate/video/assembly.mp4)
+
+[Watch in 1080p](https://huanngzhe.github.io/AmodalMate/video/assembly.mp4) · [Download the MP4](https://raw.githubusercontent.com/huanngzhe/AmodalMate/main/docs/media/assembly.mp4) · 1 min 3 sec
 
 ## Installation
 
