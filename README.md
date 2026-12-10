@@ -1,8 +1,25 @@
-# AmodalMate: Amodal 3D Completion for Assembly via Mating-Guided Interface Repair
+<p align="center"><img src="docs/figures/mark.png" width="64" height="64" alt=""></p>
+<h1 align="center">AmodalMate</h1>
+<p align="center"><strong>Amodal 3D Completion for Assembly via Mating-Guided Interface Repair</strong></p>
+<p align="center">Hongxing Fan · Zhe Huang · Xiaofan Wang · Chaoyan Hu · Lu Sheng</p>
+<p align="center">
+  <a href="https://huanngzhe.github.io/AmodalMate/"><img src="docs/figures/project.png" height="27" alt="Project page"></a>
+  <a href="https://arxiv.org/abs/2612.10420"><img src="docs/figures/paper.png" height="27" alt="Paper on arXiv: 2612.10420"></a>
+  <a href="https://huanngzhe.github.io/AmodalMate/#film-section"><img src="docs/figures/film.png" height="27" alt="Watch the 63-second assembly film"></a>
+</p>
 
-Hongxing Fan, Zhe Huang, Xiaofan Wang, Chaoyan Hu, Lu Sheng
+[![AmodalMate recovers the missing geometry of a three-arm hub, aligns it with its mating shaft, and assembles the pair. The gallery below shows other assemblies.](docs/figures/teaser.webp)](https://huanngzhe.github.io/AmodalMate/#results)
 
-AmodalMate reconstructs an occluded mechanical part from an image and fits it to a complete mating part without access to the annotated pose. Four agents handle image completion, mesh reconstruction, assembly and independent review.
+AmodalMate uses a **known mating part** to recover geometry hidden in a single image. In the hub above, the shaft constrains the shape and position of the missing bore. Four agents complete the image, reconstruct the mesh, repair the interface and check the assembled pair without access to the annotated pose.
+
+[Explore 20 assemblies in 3D](https://huanngzhe.github.io/AmodalMate/#results) · [Jump to installation](#installation)
+
+<details>
+<summary><strong>Method diagram: from image completion to verified assembly</strong></summary>
+
+![Stage 1 generates a candidate mesh. Stage 2 locates the mating interface, repairs it, estimates the pose and verifies the assembly.](docs/figures/method.webp)
+
+</details>
 
 ## Installation
 
@@ -38,10 +55,16 @@ To install without preparing a task or calling the API, use `python3.10 main.py 
 | 3D reconstruction | [TRELLIS generation](runtime/native/experiments/mating_constraints_pilot_v1/agent_pilot_v1/stage_supervisor_v1/generation.py#L50) · [Solid preparation](runtime/core/pipeline_core/solid_preparation.py) |
 | Mating-guided assembly | [Interface repair review](runtime/core/pipeline_core/staged_repair.py) · [Pose search](runtime/native/experiments/mating_constraints_pilot_v1/agent_pilot_v1/stage_supervisor_v1/four_agent_v1/assembly_compute_v1.py#L159) · [Final visual review](runtime/core/pipeline_core/assembly_display.py) |
 
+## Printed assemblies
+
+![Pairs of physical prints: a concentric ring and seat, an eye and ball joint, and a three-arm hub and shaft.](docs/figures/printed-pairs.jpg)
+
+Each pair shows the printed parts **separately** (left) and **fitted together** (right). [View the physical examples](https://huanngzhe.github.io/AmodalMate/#prints).
+
 ## Acknowledgments
 
 Our image-completion stage builds on [Multi-Agent-Amodal](https://github.com/fanhongxing/Multi-Agent-Amodal/tree/0fbcdccecad365725cd39f0f0ecdbd6c07ebbdf7) (Fan et al., ACM Multimedia 2025). See [third-party notices](THIRD_PARTY_NOTICES.md) for the adapted files and upstream license.
 
 ## License
 
-AmodalMate's own code is released under the [MIT License](LICENSE). Third-party code, data and model weights retain their respective licenses.
+AmodalMate's own code is released under the [MIT License](LICENSE). Third-party code, data and model weights retain their respective licenses. The assembly figures are derived from the Autodesk Fusion 360 Gallery Dataset and are subject to its [non-commercial research terms](licenses/Fusion360Gallery.txt).
